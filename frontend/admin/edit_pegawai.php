@@ -73,7 +73,7 @@ if (isset($_POST['submit'])) {
     <div class="sidebar">
         <div class="logo">
             Pinjem Mobil
-            <span>Admin Panel</span>
+            <span>Hi, <?= $_SESSION['nama']; ?>!</span>
         </div>
 
         <div class="menu">
