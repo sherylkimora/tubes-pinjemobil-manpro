@@ -32,7 +32,7 @@ if ($data === false) {
     <div class="sidebar">
         <div class="logo">
             Pinjem Mobil
-            <span>Admin Panel</span>
+            <span>Hi, <?= $_SESSION['nama']; ?>!</span>
         </div>
 
         <div class="menu">
@@ -40,7 +40,7 @@ if ($data === false) {
             <a href="mobil.php" class="active">Data Mobil</a>
             <a href="pegawai.php">Data Pegawai</a>
             <a href="customer.php">Data Customer</a>
-            <a href="transaksi.php">Transaksi</a>
+            <a href="transaksi.php">Data Peminjaman</a>
             <a href="../logout.php">Logout</a>
         </div>
     </div>
