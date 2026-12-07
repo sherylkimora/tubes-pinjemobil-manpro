@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan Keuangan - Pinjem Mobil</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+  h1 { margin-bottom: 4px; }
+  .cards { display: flex; gap: 12px; margin: 16px 0; flex-wrap: wrap; }
+  .card { border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; min-width: 180px; }
+  .card small { color: #666; display: block; }
+  .card strong { font-size: 18px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #ccc; padding: 8px; font-size: 14px; }
+  th { background: #f0f0f0; text-align: left; }
+  .num { text-align: right; }
+  tfoot td { font-weight: bold; background: #fafafa; }
+</style>
+</head>
+<body>
+<h1>Laporan Keuangan Pinjem Mobil</h1>
+<p>Periode: 2026-05-01 s/d 2026-05-31</p>
+
+<div class="cards">
+  <div class="card"><small>Total Transaksi</small><strong>2</strong></div>
+  <div class="card"><small>Pendapatan Sewa</small><strong>Rp 800.000</strong></div>
+  <div class="card"><small>Pendapatan Denda</small><strong>Rp 50.000</strong></div>
+  <div class="card"><small>Total Pendapatan</small><strong>Rp 850.000</strong></div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>No</th><th>Member</th><th>Mobil</th><th>Tgl Pinjam</th><th>Tgl Kembali</th>
+      <th class="num">DP</th><th class="num">Bayar Sewa</th><th class="num">Denda</th><th class="num">Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td><td>Customer Demo</td><td>Hyundai Creta (D 1940 DB)</td>
+      <td>2026-05-25</td><td>2026-05-26</td>
+      <td class="num">Rp 100.000</td><td class="num">Rp 450.000</td><td class="num">Rp 0</td><td class="num">Rp 450.000</td>
+    </tr>
+    <tr>
+      <td>2</td><td>Customer Demo</td><td>Toyota Avanza (D 1234 AB)</td>
+      <td>2026-05-25</td><td>2026-05-26</td>
+      <td class="num">Rp 100.000</td><td class="num">Rp 350.000</td><td class="num">Rp 50.000</td><td class="num">Rp 400.000</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="6">TOTAL</td>
+      <td class="num">Rp 800.000</td><td class="num">Rp 50.000</td><td class="num">Rp 850.000</td>
+    </tr>
+  </tfoot>
+</table>
+</body>
+</html>
